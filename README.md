@@ -32,3 +32,12 @@ A console-based Library Management System developed using Java and Object-Orient
 
 ## Developer
 Java Library Management System Project
+
+
+
+
+## Future Improvements
+- MySQL database integration
+- Book borrowing history
+- Due date management
+- Fine calculation
