@@ -30,3 +30,4 @@ public class Student {
         System.out.println("Department: " + department);
     }
 }
+yeeah give a
