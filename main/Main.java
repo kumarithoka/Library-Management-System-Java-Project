@@ -21,7 +21,7 @@ public class Main {
 
         do {
             System.out.println("\n===== LIBRARY MANAGEMENT SYSTEM =====");
-            System.out.println("Welcome to Java library");
+            System.out.println("Welcome to library System");
             System.out.println("1. Add Book");
             System.out.println("2. Display All Books");
             System.out.println("3. Search Book");
