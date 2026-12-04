@@ -318,6 +318,7 @@ public class Library {
             System.out.println("9. Display User Borrowed Books");
             System.out.println("10. Display All Users");
             System.out.println("0. Exit");
+            System.out.println("Welcome to library manageent system");
 
             System.out.print("Enter your choice: ");
             choice = sc.nextInt();
